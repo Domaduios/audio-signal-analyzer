@@ -24,10 +24,10 @@
       },
       {
         "name": "Shahd Alaa",
-        "id": "24030087"
+        "id": "25030087"
       }
     ],
-    "verificationSource": "Independent Python/SciPy numerical verification matching Audio_Signal_Analyzer.m"
+    "verificationSource": "GNU Octave 11.3.0 execution + Python/SciPy numerical cross-check matching Audio_Signal_Analyzer.m"
   },
   "audio": {
     "filename": "sample-5s-stereo-44100.wav",
@@ -14691,9 +14691,9 @@
     "randomSeed": 42,
     "cutoffFreqHz": 600.0,
     "filterOrder": 4,
-    "snrNoisyDb": 1.73,
-    "snrFilteredDb": 17.69,
-    "snrImprovementDb": 15.96,
+    "snrNoisyDb": 1.76,
+    "snrFilteredDb": 17.94,
+    "snrImprovementDb": 16.18,
     "waveformsZoom40ms": [
       {
         "tMs": 0.0,
@@ -18624,8 +18624,8 @@
     "durationSec": 4.5,
     "noiseSigma": 0.08,
     "cutoffFreqHz": 3400.0,
-    "snrNoisyDb": 8.65,
-    "snrFilteredDb": 16.87,
+    "snrNoisyDb": 8.68,
+    "snrFilteredDb": 16.91,
     "snrImprovementDb": 8.23
   },
   "compression": {

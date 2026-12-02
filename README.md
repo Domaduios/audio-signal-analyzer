@@ -10,7 +10,7 @@ An end-to-end MATLAB / GNU Octave digital signal processing project and interact
 | 2 | **Abanoub Bahaa** | `24030025` |
 | 3 | **Mohamed Abdou** | `24030030` |
 | 4 | **Mariam Mohamed** | `24030054` |
-| 5 | **Shahd Alaa** | `24030087` |
+| 5 | **Shahd Alaa** | `25030087` |
 
 - **University:** Innovation University
 - **Faculty:** Faculty of Computers and Information Technology
@@ -21,8 +21,8 @@ An end-to-end MATLAB / GNU Octave digital signal processing project and interact
 1. **Part 0 — Audio Loading & Visualization:** Load `sample-5s-stereo-44100.wav` via `audioread`, extract mono Channel 1, slice a 3.0 s clip (132,300 samples at 44,100 Hz), and plot the waveform.
 2. **Part 1 — Fourier Series:** Approximate a 0.05 s segment ($T = 0.05\text{ s}, \omega_0 = 2\pi/T$) using numerical Euler coefficients ($N = 50$) via `trapz`, convert to amplitude-phase form via `atan2`, plot with `stem`, and compare reconstructions for $N \in \{5, 10, 20, 50\}$.
 3. **Part 2 — Numerical Fourier Transform vs. FFT:** Compute $X(f)$ for $f = 0\dots 4000\text{ Hz}$ in 5 Hz steps using `trapz` (without FFT), mark spectral peaks, and compare against scaled `fft` ($\Delta f = 0.333\text{ Hz}$).
-4. **Part 3 — Noise Addition, Removal & Audio Playback:** Add white Gaussian noise ($\sigma = 0.1$, `rng(42)`), apply a zero-phase 4th-order Butterworth low-pass filter ($f_c = 600\text{ Hz}$), measure SNR improvement (**1.73 dB → 17.69 dB, +15.96 dB**), play **Clean → Noisy → Filtered** sequentially, and export `clean_audio.wav`, `noisy_audio.wav`, `filtered_audio.wav`.
-5. **Bonus — Real Human Speech Demonstration:** Apply noise addition ($\sigma = 0.08$) and voice-band LPF ($f_c = 3400\text{ Hz}$) to a Public Domain NASA Apollo 11 clip (`speech_input.wav`), improving SNR from **8.65 dB → 16.87 dB (+8.23 dB)** and exporting `speech_clean.wav`, `speech_noisy.wav`, `speech_filtered.wav`.
+4. **Part 3 — Noise Addition, Removal & Audio Playback:** Add white Gaussian noise ($\sigma = 0.1$, `rng(42)`), apply a zero-phase 4th-order Butterworth low-pass filter ($f_c = 600\text{ Hz}$), measure SNR improvement (**1.76 dB → 17.94 dB, +16.18 dB**), play **Clean → Noisy → Filtered** sequentially, and export `clean_audio.wav`, `noisy_audio.wav`, `filtered_audio.wav`.
+5. **Bonus — Real Human Speech Demonstration:** Apply noise addition ($\sigma = 0.08$) and voice-band LPF ($f_c = 3400\text{ Hz}$) to a Public Domain NASA Apollo 11 clip (`speech_input.wav`), improving SNR from **8.68 dB → 16.91 dB (+8.23 dB)** and exporting `speech_clean.wav`, `speech_noisy.wav`, `speech_filtered.wav`.
 6. **Part 4 — Frequency-Domain Compression:** Retain the $K$ largest conjugate-symmetric one-sided FFT components. **$K = 50$** (100 non-zero bins, **1,323×** compression ratio) achieves **3.56%** relative error ($\le 5\%$ threshold) and exports `compressed_audio.wav`.
 
 ## Speech Sample Source & License
