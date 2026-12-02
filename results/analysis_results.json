@@ -1,13 +1,33 @@
 {
   "metadata": {
-    "studentName": "Domaduios Youssef Farag",
-    "studentId": "24030159",
     "university": "Innovation University",
     "faculty": "Faculty of Computers and Information Technology",
     "courseCode": "BS212",
     "courseName": "Mathematics (3) - Differential Equations and Fourier Transforms",
     "projectTitle": "Audio Signal Analyzer",
-    "verificationSource": "Independent Python/SciPy numerical verification matching Audio_Signal_Analyzer.m (MATLAB not installed in execution environment)"
+    "teamMembers": [
+      {
+        "name": "Domaduios Youssef",
+        "id": "24030159"
+      },
+      {
+        "name": "Abanoub Bahaa",
+        "id": "24030025"
+      },
+      {
+        "name": "Mohamed Abdou",
+        "id": "24030030"
+      },
+      {
+        "name": "Mariam Mohamed",
+        "id": "24030054"
+      },
+      {
+        "name": "Shahd Alaa",
+        "id": "24030087"
+      }
+    ],
+    "verificationSource": "Independent Python/SciPy numerical verification matching Audio_Signal_Analyzer.m"
   },
   "audio": {
     "filename": "sample-5s-stereo-44100.wav",
@@ -6340,8 +6360,8 @@
   "fourierTransform": {
     "trapzStepHz": 5,
     "fftResolutionHz": 0.3333,
-    "trapzTimeSec": 23.025,
-    "fftTimeSec": 0.01634,
+    "trapzTimeSec": 4.3144,
+    "fftTimeSec": 0.00336,
     "detectedPeaks": [
       {
         "freqHz": 330.0,
@@ -6350,812 +6370,6 @@
       {
         "freqHz": 260.0,
         "magnitude": 0.00341
-      }
-    ],
-    "trapzSpectrum": [
-      {
-        "freqHz": 0.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 10.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 20.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 30.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 40.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 50.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 60.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 70.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 80.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 90.0,
-        "magTrapz": 9e-05
-      },
-      {
-        "freqHz": 100.0,
-        "magTrapz": 9e-05
-      },
-      {
-        "freqHz": 110.0,
-        "magTrapz": 9e-05
-      },
-      {
-        "freqHz": 120.0,
-        "magTrapz": 9e-05
-      },
-      {
-        "freqHz": 130.0,
-        "magTrapz": 0.0001
-      },
-      {
-        "freqHz": 140.0,
-        "magTrapz": 0.0001
-      },
-      {
-        "freqHz": 150.0,
-        "magTrapz": 0.00011
-      },
-      {
-        "freqHz": 160.0,
-        "magTrapz": 0.00011
-      },
-      {
-        "freqHz": 170.0,
-        "magTrapz": 0.00012
-      },
-      {
-        "freqHz": 180.0,
-        "magTrapz": 0.00013
-      },
-      {
-        "freqHz": 190.0,
-        "magTrapz": 0.00014
-      },
-      {
-        "freqHz": 200.0,
-        "magTrapz": 0.00016
-      },
-      {
-        "freqHz": 210.0,
-        "magTrapz": 0.00018
-      },
-      {
-        "freqHz": 220.0,
-        "magTrapz": 0.0002
-      },
-      {
-        "freqHz": 230.0,
-        "magTrapz": 0.00025
-      },
-      {
-        "freqHz": 240.0,
-        "magTrapz": 0.00033
-      },
-      {
-        "freqHz": 250.0,
-        "magTrapz": 0.00056
-      },
-      {
-        "freqHz": 260.0,
-        "magTrapz": 0.00341
-      },
-      {
-        "freqHz": 270.0,
-        "magTrapz": 0.00053
-      },
-      {
-        "freqHz": 280.0,
-        "magTrapz": 0.00016
-      },
-      {
-        "freqHz": 290.0,
-        "magTrapz": 3e-05
-      },
-      {
-        "freqHz": 300.0,
-        "magTrapz": 6e-05
-      },
-      {
-        "freqHz": 310.0,
-        "magTrapz": 0.00019
-      },
-      {
-        "freqHz": 320.0,
-        "magTrapz": 0.00049
-      },
-      {
-        "freqHz": 330.0,
-        "magTrapz": 0.01463
-      },
-      {
-        "freqHz": 340.0,
-        "magTrapz": 0.00057
-      },
-      {
-        "freqHz": 350.0,
-        "magTrapz": 0.0003
-      },
-      {
-        "freqHz": 360.0,
-        "magTrapz": 0.00021
-      },
-      {
-        "freqHz": 370.0,
-        "magTrapz": 0.00016
-      },
-      {
-        "freqHz": 380.0,
-        "magTrapz": 0.00013
-      },
-      {
-        "freqHz": 390.0,
-        "magTrapz": 0.00011
-      },
-      {
-        "freqHz": 400.0,
-        "magTrapz": 0.0001
-      },
-      {
-        "freqHz": 410.0,
-        "magTrapz": 8e-05
-      },
-      {
-        "freqHz": 420.0,
-        "magTrapz": 7e-05
-      },
-      {
-        "freqHz": 430.0,
-        "magTrapz": 7e-05
-      },
-      {
-        "freqHz": 440.0,
-        "magTrapz": 6e-05
-      },
-      {
-        "freqHz": 450.0,
-        "magTrapz": 5e-05
-      },
-      {
-        "freqHz": 460.0,
-        "magTrapz": 5e-05
-      },
-      {
-        "freqHz": 470.0,
-        "magTrapz": 5e-05
-      },
-      {
-        "freqHz": 480.0,
-        "magTrapz": 4e-05
-      },
-      {
-        "freqHz": 490.0,
-        "magTrapz": 4e-05
-      },
-      {
-        "freqHz": 500.0,
-        "magTrapz": 4e-05
-      },
-      {
-        "freqHz": 510.0,
-        "magTrapz": 3e-05
-      },
-      {
-        "freqHz": 520.0,
-        "magTrapz": 3e-05
-      },
-      {
-        "freqHz": 530.0,
-        "magTrapz": 3e-05
-      },
-      {
-        "freqHz": 540.0,
-        "magTrapz": 3e-05
-      },
-      {
-        "freqHz": 550.0,
-        "magTrapz": 3e-05
-      },
-      {
-        "freqHz": 560.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 570.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 580.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 590.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 600.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 610.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 620.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 630.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 640.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 650.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 660.0,
-        "magTrapz": 2e-05
-      },
-      {
-        "freqHz": 670.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 680.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 690.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 700.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 710.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 720.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 730.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 740.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 750.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 760.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 770.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 780.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 790.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 800.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 810.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 820.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 830.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 840.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 850.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 860.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 870.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 880.0,
-        "magTrapz": 1e-05
-      },
-      {
-        "freqHz": 890.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 900.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 910.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 920.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 930.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 940.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 950.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 960.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 970.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 980.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 990.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1000.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1010.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1020.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1030.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1040.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1050.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1060.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1070.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1080.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1090.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1100.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1110.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1120.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1130.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1140.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1150.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1160.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1170.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1180.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1190.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1200.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1210.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1220.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1230.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1240.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1250.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1260.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1270.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1280.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1290.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1300.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1310.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1320.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1330.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1340.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1350.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1360.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1370.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1380.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1390.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1400.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1410.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1420.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1430.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1440.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1450.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1460.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1470.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1480.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1490.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1500.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1510.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1520.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1530.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1540.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1550.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1560.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1570.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1580.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1590.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1600.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1610.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1620.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1630.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1640.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1650.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1660.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1670.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1680.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1690.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1700.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1710.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1720.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1730.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1740.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1750.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1760.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1770.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1780.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1790.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1800.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1810.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1820.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1830.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1840.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1850.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1860.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1870.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1880.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1890.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1900.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1910.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1920.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1930.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1940.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1950.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1960.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1970.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1980.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 1990.0,
-        "magTrapz": 0.0
-      },
-      {
-        "freqHz": 2000.0,
-        "magTrapz": 0.0
       }
     ],
     "comparisonSpectrum200to500Hz": [
@@ -16999,2813 +16213,2423 @@
         "freqHz": 0.0,
         "clean": 7e-05,
         "noisy": 0.0011,
-        "filtered": 0.0011,
-        "filterGain": 1.0
+        "filtered": 0.0011
       },
       {
         "freqHz": 5.0,
         "clean": 7e-05,
         "noisy": 0.0008,
-        "filtered": 0.0008,
-        "filterGain": 1.0
+        "filtered": 0.0008
       },
       {
         "freqHz": 10.0,
         "clean": 7e-05,
         "noisy": 0.0009,
-        "filtered": 0.0009,
-        "filterGain": 1.0
+        "filtered": 0.0009
       },
       {
         "freqHz": 15.0,
         "clean": 7e-05,
         "noisy": 0.00092,
-        "filtered": 0.00092,
-        "filterGain": 1.0
+        "filtered": 0.00092
       },
       {
         "freqHz": 20.0,
         "clean": 7e-05,
         "noisy": 0.00062,
-        "filtered": 0.00062,
-        "filterGain": 1.0
+        "filtered": 0.00062
       },
       {
         "freqHz": 25.0,
         "clean": 7e-05,
         "noisy": 0.00036,
-        "filtered": 0.00036,
-        "filterGain": 1.0
+        "filtered": 0.00036
       },
       {
         "freqHz": 30.0,
         "clean": 7e-05,
         "noisy": 0.00217,
-        "filtered": 0.00217,
-        "filterGain": 1.0
+        "filtered": 0.00217
       },
       {
         "freqHz": 35.0,
         "clean": 7e-05,
         "noisy": 0.00097,
-        "filtered": 0.00097,
-        "filterGain": 1.0
+        "filtered": 0.00097
       },
       {
         "freqHz": 40.0,
         "clean": 8e-05,
         "noisy": 0.00027,
-        "filtered": 0.00027,
-        "filterGain": 1.0
+        "filtered": 0.00027
       },
       {
         "freqHz": 45.0,
         "clean": 8e-05,
         "noisy": 0.00095,
-        "filtered": 0.00095,
-        "filterGain": 1.0
+        "filtered": 0.00095
       },
       {
         "freqHz": 50.0,
         "clean": 8e-05,
         "noisy": 0.00052,
-        "filtered": 0.00052,
-        "filterGain": 1.0
+        "filtered": 0.00052
       },
       {
         "freqHz": 55.0,
         "clean": 8e-05,
         "noisy": 0.0006,
-        "filtered": 0.0006,
-        "filterGain": 1.0
+        "filtered": 0.0006
       },
       {
         "freqHz": 60.0,
         "clean": 8e-05,
         "noisy": 0.00148,
-        "filtered": 0.00148,
-        "filterGain": 1.0
+        "filtered": 0.00148
       },
       {
         "freqHz": 65.0,
         "clean": 8e-05,
         "noisy": 0.00091,
-        "filtered": 0.00091,
-        "filterGain": 1.0
+        "filtered": 0.00091
       },
       {
         "freqHz": 70.0,
         "clean": 8e-05,
         "noisy": 0.00087,
-        "filtered": 0.00087,
-        "filterGain": 1.0
+        "filtered": 0.00087
       },
       {
         "freqHz": 75.0,
         "clean": 8e-05,
         "noisy": 0.00071,
-        "filtered": 0.00071,
-        "filterGain": 1.0
+        "filtered": 0.00071
       },
       {
         "freqHz": 80.0,
         "clean": 8e-05,
         "noisy": 0.00098,
-        "filtered": 0.00098,
-        "filterGain": 1.0
+        "filtered": 0.00098
       },
       {
         "freqHz": 85.0,
         "clean": 8e-05,
         "noisy": 0.00031,
-        "filtered": 0.00031,
-        "filterGain": 1.0
+        "filtered": 0.00031
       },
       {
         "freqHz": 90.0,
         "clean": 8e-05,
         "noisy": 0.00047,
-        "filtered": 0.00047,
-        "filterGain": 1.0
+        "filtered": 0.00047
       },
       {
         "freqHz": 95.0,
         "clean": 8e-05,
         "noisy": 0.00069,
-        "filtered": 0.00069,
-        "filterGain": 1.0
+        "filtered": 0.00069
       },
       {
         "freqHz": 100.0,
         "clean": 8e-05,
         "noisy": 0.00116,
-        "filtered": 0.00116,
-        "filterGain": 1.0
+        "filtered": 0.00116
       },
       {
         "freqHz": 105.0,
         "clean": 9e-05,
         "noisy": 0.00064,
-        "filtered": 0.00064,
-        "filterGain": 1.0
+        "filtered": 0.00064
       },
       {
         "freqHz": 110.0,
         "clean": 9e-05,
         "noisy": 0.00119,
-        "filtered": 0.00119,
-        "filterGain": 1.0
+        "filtered": 0.00119
       },
       {
         "freqHz": 115.0,
         "clean": 9e-05,
         "noisy": 0.00108,
-        "filtered": 0.00108,
-        "filterGain": 1.0
+        "filtered": 0.00108
       },
       {
         "freqHz": 120.0,
         "clean": 9e-05,
         "noisy": 0.00119,
-        "filtered": 0.00119,
-        "filterGain": 1.0
+        "filtered": 0.00119
       },
       {
         "freqHz": 125.0,
         "clean": 9e-05,
         "noisy": 0.00064,
-        "filtered": 0.00064,
-        "filterGain": 1.0
+        "filtered": 0.00064
       },
       {
         "freqHz": 130.0,
         "clean": 9e-05,
         "noisy": 0.00079,
-        "filtered": 0.00079,
-        "filterGain": 1.0
+        "filtered": 0.00079
       },
       {
         "freqHz": 135.0,
         "clean": 0.0001,
         "noisy": 0.0006,
-        "filtered": 0.0006,
-        "filterGain": 1.0
+        "filtered": 0.0006
       },
       {
         "freqHz": 140.0,
         "clean": 0.0001,
         "noisy": 0.00071,
-        "filtered": 0.00071,
-        "filterGain": 1.0
+        "filtered": 0.00071
       },
       {
         "freqHz": 145.0,
         "clean": 0.0001,
         "noisy": 0.001,
-        "filtered": 0.001,
-        "filterGain": 1.0
+        "filtered": 0.001
       },
       {
         "freqHz": 150.0,
         "clean": 0.0001,
         "noisy": 0.00062,
-        "filtered": 0.00062,
-        "filterGain": 1.0
+        "filtered": 0.00062
       },
       {
         "freqHz": 155.0,
         "clean": 0.00011,
         "noisy": 0.00101,
-        "filtered": 0.00101,
-        "filterGain": 1.0
+        "filtered": 0.00101
       },
       {
         "freqHz": 160.0,
         "clean": 0.00011,
         "noisy": 0.00035,
-        "filtered": 0.00035,
-        "filterGain": 1.0
+        "filtered": 0.00035
       },
       {
         "freqHz": 165.0,
         "clean": 0.00011,
         "noisy": 0.00044,
-        "filtered": 0.00044,
-        "filterGain": 1.0
+        "filtered": 0.00044
       },
       {
         "freqHz": 170.0,
         "clean": 0.00012,
         "noisy": 0.00035,
-        "filtered": 0.00035,
-        "filterGain": 1.0
+        "filtered": 0.00035
       },
       {
         "freqHz": 175.0,
         "clean": 0.00012,
         "noisy": 0.00043,
-        "filtered": 0.00043,
-        "filterGain": 0.9999
+        "filtered": 0.00043
       },
       {
         "freqHz": 180.0,
         "clean": 0.00012,
         "noisy": 0.00086,
-        "filtered": 0.00086,
-        "filterGain": 0.9999
+        "filtered": 0.00086
       },
       {
         "freqHz": 185.0,
         "clean": 0.00013,
         "noisy": 0.00066,
-        "filtered": 0.00066,
-        "filterGain": 0.9999
+        "filtered": 0.00066
       },
       {
         "freqHz": 190.0,
         "clean": 0.00014,
         "noisy": 0.00062,
-        "filtered": 0.00062,
-        "filterGain": 0.9999
+        "filtered": 0.00062
       },
       {
         "freqHz": 195.0,
         "clean": 0.00014,
         "noisy": 0.00024,
-        "filtered": 0.00024,
-        "filterGain": 0.9999
+        "filtered": 0.00024
       },
       {
         "freqHz": 200.0,
         "clean": 0.00015,
         "noisy": 0.00027,
-        "filtered": 0.00027,
-        "filterGain": 0.9998
+        "filtered": 0.00027
       },
       {
         "freqHz": 205.0,
         "clean": 0.00016,
         "noisy": 0.00023,
-        "filtered": 0.00023,
-        "filterGain": 0.9998
+        "filtered": 0.00023
       },
       {
         "freqHz": 210.0,
         "clean": 0.00017,
         "noisy": 0.00075,
-        "filtered": 0.00075,
-        "filterGain": 0.9998
+        "filtered": 0.00075
       },
       {
         "freqHz": 215.0,
         "clean": 0.00018,
         "noisy": 0.00204,
-        "filtered": 0.00204,
-        "filterGain": 0.9997
+        "filtered": 0.00204
       },
       {
         "freqHz": 220.0,
         "clean": 0.0002,
         "noisy": 0.00058,
-        "filtered": 0.00058,
-        "filterGain": 0.9997
+        "filtered": 0.00058
       },
       {
         "freqHz": 225.0,
         "clean": 0.00022,
         "noisy": 0.00149,
-        "filtered": 0.00149,
-        "filterGain": 0.9996
+        "filtered": 0.00149
       },
       {
         "freqHz": 230.0,
         "clean": 0.00025,
         "noisy": 0.00138,
-        "filtered": 0.00137,
-        "filterGain": 0.9995
+        "filtered": 0.00137
       },
       {
         "freqHz": 235.0,
         "clean": 0.00028,
         "noisy": 0.00047,
-        "filtered": 0.00047,
-        "filterGain": 0.9994
+        "filtered": 0.00047
       },
       {
         "freqHz": 240.0,
         "clean": 0.00033,
         "noisy": 0.00131,
-        "filtered": 0.00131,
-        "filterGain": 0.9993
+        "filtered": 0.00131
       },
       {
         "freqHz": 245.0,
         "clean": 0.00041,
         "noisy": 0.00113,
-        "filtered": 0.00113,
-        "filterGain": 0.9992
+        "filtered": 0.00113
       },
       {
         "freqHz": 250.0,
         "clean": 0.00055,
         "noisy": 0.00057,
-        "filtered": 0.00057,
-        "filterGain": 0.9991
+        "filtered": 0.00057
       },
       {
         "freqHz": 255.0,
         "clean": 0.0009,
         "noisy": 0.00034,
-        "filtered": 0.00034,
-        "filterGain": 0.9989
+        "filtered": 0.00034
       },
       {
         "freqHz": 260.0,
         "clean": 0.0034,
         "noisy": 0.00343,
-        "filtered": 0.00343,
-        "filterGain": 0.9988
+        "filtered": 0.00343
       },
       {
         "freqHz": 265.0,
         "clean": 0.0015,
         "noisy": 0.00188,
-        "filtered": 0.00187,
-        "filterGain": 0.9986
+        "filtered": 0.00187
       },
       {
         "freqHz": 270.0,
         "clean": 0.00053,
         "noisy": 0.00064,
-        "filtered": 0.00064,
-        "filterGain": 0.9983
+        "filtered": 0.00064
       },
       {
         "freqHz": 275.0,
         "clean": 0.00029,
         "noisy": 0.00015,
-        "filtered": 0.00015,
-        "filterGain": 0.9981
+        "filtered": 0.00015
       },
       {
         "freqHz": 280.0,
         "clean": 0.00017,
         "noisy": 0.00032,
-        "filtered": 0.00032,
-        "filterGain": 0.9978
+        "filtered": 0.00032
       },
       {
         "freqHz": 285.0,
         "clean": 9e-05,
         "noisy": 0.00132,
-        "filtered": 0.00131,
-        "filterGain": 0.9974
+        "filtered": 0.00131
       },
       {
         "freqHz": 290.0,
         "clean": 4e-05,
         "noisy": 0.00097,
-        "filtered": 0.00097,
-        "filterGain": 0.997
+        "filtered": 0.00097
       },
       {
         "freqHz": 295.0,
         "clean": 1e-05,
         "noisy": 0.00011,
-        "filtered": 0.00011,
-        "filterGain": 0.9966
+        "filtered": 0.00011
       },
       {
         "freqHz": 300.0,
         "clean": 6e-05,
         "noisy": 0.00029,
-        "filtered": 0.00029,
-        "filterGain": 0.9961
+        "filtered": 0.00029
       },
       {
         "freqHz": 305.0,
         "clean": 0.00011,
         "noisy": 0.00078,
-        "filtered": 0.00077,
-        "filterGain": 0.9956
+        "filtered": 0.00077
       },
       {
         "freqHz": 310.0,
         "clean": 0.00018,
         "noisy": 0.00056,
-        "filtered": 0.00056,
-        "filterGain": 0.9949
+        "filtered": 0.00056
       },
       {
         "freqHz": 315.0,
         "clean": 0.00029,
         "noisy": 0.00035,
-        "filtered": 0.00035,
-        "filterGain": 0.9943
+        "filtered": 0.00035
       },
       {
         "freqHz": 320.0,
         "clean": 0.00048,
         "noisy": 0.00182,
-        "filtered": 0.00181,
-        "filterGain": 0.9935
+        "filtered": 0.00181
       },
       {
         "freqHz": 325.0,
         "clean": 0.0011,
         "noisy": 0.00146,
-        "filtered": 0.00145,
-        "filterGain": 0.9926
+        "filtered": 0.00145
       },
       {
         "freqHz": 330.0,
         "clean": 0.01463,
         "noisy": 0.01485,
-        "filtered": 0.01472,
-        "filterGain": 0.9917
+        "filtered": 0.01472
       },
       {
         "freqHz": 335.0,
         "clean": 0.00106,
         "noisy": 0.00074,
-        "filtered": 0.00073,
-        "filterGain": 0.9906
+        "filtered": 0.00073
       },
       {
         "freqHz": 340.0,
         "clean": 0.00057,
         "noisy": 0.00213,
-        "filtered": 0.0021,
-        "filterGain": 0.9895
+        "filtered": 0.0021
       },
       {
         "freqHz": 345.0,
         "clean": 0.0004,
         "noisy": 0.00127,
-        "filtered": 0.00125,
-        "filterGain": 0.9882
+        "filtered": 0.00125
       },
       {
         "freqHz": 350.0,
         "clean": 0.00031,
         "noisy": 0.00076,
-        "filtered": 0.00075,
-        "filterGain": 0.9868
+        "filtered": 0.00075
       },
       {
         "freqHz": 355.0,
         "clean": 0.00025,
         "noisy": 0.00113,
-        "filtered": 0.00111,
-        "filterGain": 0.9852
+        "filtered": 0.00111
       },
       {
         "freqHz": 360.0,
         "clean": 0.00022,
         "noisy": 0.0017,
-        "filtered": 0.00168,
-        "filterGain": 0.9835
+        "filtered": 0.00168
       },
       {
         "freqHz": 365.0,
         "clean": 0.00019,
         "noisy": 0.00068,
-        "filtered": 0.00067,
-        "filterGain": 0.9816
+        "filtered": 0.00067
       },
       {
         "freqHz": 370.0,
         "clean": 0.00017,
         "noisy": 0.00035,
-        "filtered": 0.00034,
-        "filterGain": 0.9795
+        "filtered": 0.00034
       },
       {
         "freqHz": 375.0,
         "clean": 0.00015,
         "noisy": 0.00081,
-        "filtered": 0.00079,
-        "filterGain": 0.9772
+        "filtered": 0.00079
       },
       {
         "freqHz": 380.0,
         "clean": 0.00014,
         "noisy": 0.00144,
-        "filtered": 0.0014,
-        "filterGain": 0.9748
+        "filtered": 0.0014
       },
       {
         "freqHz": 385.0,
         "clean": 0.00013,
         "noisy": 0.00144,
-        "filtered": 0.0014,
-        "filterGain": 0.9721
+        "filtered": 0.0014
       },
       {
         "freqHz": 390.0,
         "clean": 0.00012,
         "noisy": 0.00043,
-        "filtered": 0.00041,
-        "filterGain": 0.9691
+        "filtered": 0.00041
       },
       {
         "freqHz": 395.0,
         "clean": 0.00011,
         "noisy": 0.00051,
-        "filtered": 0.00049,
-        "filterGain": 0.9659
+        "filtered": 0.00049
       },
       {
         "freqHz": 400.0,
         "clean": 0.0001,
         "noisy": 0.00045,
-        "filtered": 0.00044,
-        "filterGain": 0.9624
+        "filtered": 0.00044
       },
       {
         "freqHz": 405.0,
         "clean": 9e-05,
         "noisy": 0.00023,
-        "filtered": 0.00022,
-        "filterGain": 0.9587
+        "filtered": 0.00022
       },
       {
         "freqHz": 410.0,
         "clean": 9e-05,
         "noisy": 0.00047,
-        "filtered": 0.00045,
-        "filterGain": 0.9546
+        "filtered": 0.00045
       },
       {
         "freqHz": 415.0,
         "clean": 8e-05,
         "noisy": 0.0007,
-        "filtered": 0.00066,
-        "filterGain": 0.9502
+        "filtered": 0.00066
       },
       {
         "freqHz": 420.0,
         "clean": 8e-05,
         "noisy": 0.00037,
-        "filtered": 0.00035,
-        "filterGain": 0.9455
+        "filtered": 0.00035
       },
       {
         "freqHz": 425.0,
         "clean": 7e-05,
         "noisy": 0.00012,
-        "filtered": 0.00011,
-        "filterGain": 0.9404
+        "filtered": 0.00011
       },
       {
         "freqHz": 430.0,
         "clean": 7e-05,
         "noisy": 0.00103,
-        "filtered": 0.00096,
-        "filterGain": 0.9349
+        "filtered": 0.00096
       },
       {
         "freqHz": 435.0,
         "clean": 7e-05,
         "noisy": 0.00028,
-        "filtered": 0.00026,
-        "filterGain": 0.9291
+        "filtered": 0.00026
       },
       {
         "freqHz": 440.0,
         "clean": 6e-05,
         "noisy": 0.00084,
-        "filtered": 0.00078,
-        "filterGain": 0.9228
+        "filtered": 0.00078
       },
       {
         "freqHz": 445.0,
         "clean": 6e-05,
         "noisy": 0.00048,
-        "filtered": 0.00044,
-        "filterGain": 0.9161
+        "filtered": 0.00044
       },
       {
         "freqHz": 450.0,
         "clean": 6e-05,
         "noisy": 0.00074,
-        "filtered": 0.00067,
-        "filterGain": 0.909
+        "filtered": 0.00067
       },
       {
         "freqHz": 455.0,
         "clean": 6e-05,
         "noisy": 0.00045,
-        "filtered": 0.0004,
-        "filterGain": 0.9014
+        "filtered": 0.0004
       },
       {
         "freqHz": 460.0,
         "clean": 6e-05,
         "noisy": 9e-05,
-        "filtered": 8e-05,
-        "filterGain": 0.8934
+        "filtered": 8e-05
       },
       {
         "freqHz": 465.0,
         "clean": 5e-05,
         "noisy": 0.00012,
-        "filtered": 0.00011,
-        "filterGain": 0.8848
+        "filtered": 0.00011
       },
       {
         "freqHz": 470.0,
         "clean": 5e-05,
         "noisy": 0.00076,
-        "filtered": 0.00066,
-        "filterGain": 0.8758
+        "filtered": 0.00066
       },
       {
         "freqHz": 475.0,
         "clean": 5e-05,
         "noisy": 0.00083,
-        "filtered": 0.00072,
-        "filterGain": 0.8663
+        "filtered": 0.00072
       },
       {
         "freqHz": 480.0,
         "clean": 5e-05,
         "noisy": 0.00108,
-        "filtered": 0.00092,
-        "filterGain": 0.8563
+        "filtered": 0.00092
       },
       {
         "freqHz": 485.0,
         "clean": 5e-05,
         "noisy": 0.00017,
-        "filtered": 0.00015,
-        "filterGain": 0.8458
+        "filtered": 0.00015
       },
       {
         "freqHz": 490.0,
         "clean": 4e-05,
         "noisy": 0.00067,
-        "filtered": 0.00056,
-        "filterGain": 0.8348
+        "filtered": 0.00056
       },
       {
         "freqHz": 495.0,
         "clean": 4e-05,
         "noisy": 0.00079,
-        "filtered": 0.00065,
-        "filterGain": 0.8233
+        "filtered": 0.00065
       },
       {
         "freqHz": 500.0,
         "clean": 4e-05,
         "noisy": 0.00032,
-        "filtered": 0.00026,
-        "filterGain": 0.8113
+        "filtered": 0.00026
       },
       {
         "freqHz": 505.0,
         "clean": 4e-05,
         "noisy": 0.00042,
-        "filtered": 0.00034,
-        "filterGain": 0.7988
+        "filtered": 0.00034
       },
       {
         "freqHz": 510.0,
         "clean": 4e-05,
         "noisy": 0.00065,
-        "filtered": 0.00051,
-        "filterGain": 0.7859
+        "filtered": 0.00051
       },
       {
         "freqHz": 515.0,
         "clean": 4e-05,
         "noisy": 0.00087,
-        "filtered": 0.00067,
-        "filterGain": 0.7724
+        "filtered": 0.00067
       },
       {
         "freqHz": 520.0,
         "clean": 4e-05,
         "noisy": 0.00072,
-        "filtered": 0.00055,
-        "filterGain": 0.7586
+        "filtered": 0.00055
       },
       {
         "freqHz": 525.0,
         "clean": 4e-05,
         "noisy": 0.00085,
-        "filtered": 0.00063,
-        "filterGain": 0.7443
+        "filtered": 0.00063
       },
       {
         "freqHz": 530.0,
         "clean": 3e-05,
         "noisy": 0.00074,
-        "filtered": 0.00054,
-        "filterGain": 0.7296
+        "filtered": 0.00054
       },
       {
         "freqHz": 535.0,
         "clean": 3e-05,
         "noisy": 0.00048,
-        "filtered": 0.00034,
-        "filterGain": 0.7145
+        "filtered": 0.00034
       },
       {
         "freqHz": 540.0,
         "clean": 3e-05,
         "noisy": 0.00086,
-        "filtered": 0.0006,
-        "filterGain": 0.6991
+        "filtered": 0.0006
       },
       {
         "freqHz": 545.0,
         "clean": 3e-05,
         "noisy": 0.00047,
-        "filtered": 0.00032,
-        "filterGain": 0.6833
+        "filtered": 0.00032
       },
       {
         "freqHz": 550.0,
         "clean": 3e-05,
         "noisy": 0.00087,
-        "filtered": 0.00058,
-        "filterGain": 0.6673
+        "filtered": 0.00058
       },
       {
         "freqHz": 555.0,
         "clean": 3e-05,
         "noisy": 0.00094,
-        "filtered": 0.00061,
-        "filterGain": 0.6511
+        "filtered": 0.00061
       },
       {
         "freqHz": 560.0,
         "clean": 3e-05,
         "noisy": 0.00093,
-        "filtered": 0.00059,
-        "filterGain": 0.6346
+        "filtered": 0.00059
       },
       {
         "freqHz": 565.0,
         "clean": 3e-05,
         "noisy": 0.00033,
-        "filtered": 0.0002,
-        "filterGain": 0.6179
+        "filtered": 0.0002
       },
       {
         "freqHz": 570.0,
         "clean": 3e-05,
         "noisy": 0.00011,
-        "filtered": 7e-05,
-        "filterGain": 0.6012
+        "filtered": 7e-05
       },
       {
         "freqHz": 575.0,
         "clean": 3e-05,
         "noisy": 0.0006,
-        "filtered": 0.00035,
-        "filterGain": 0.5843
+        "filtered": 0.00035
       },
       {
         "freqHz": 580.0,
         "clean": 3e-05,
         "noisy": 0.00112,
-        "filtered": 0.00064,
-        "filterGain": 0.5674
+        "filtered": 0.00064
       },
       {
         "freqHz": 585.0,
         "clean": 3e-05,
         "noisy": 0.00101,
-        "filtered": 0.00056,
-        "filterGain": 0.5505
+        "filtered": 0.00056
       },
       {
         "freqHz": 590.0,
         "clean": 3e-05,
         "noisy": 0.00078,
-        "filtered": 0.00042,
-        "filterGain": 0.5336
+        "filtered": 0.00042
       },
       {
         "freqHz": 595.0,
         "clean": 2e-05,
         "noisy": 0.00044,
-        "filtered": 0.00023,
-        "filterGain": 0.5167
+        "filtered": 0.00023
       },
       {
         "freqHz": 600.0,
         "clean": 2e-05,
         "noisy": 0.0003,
-        "filtered": 0.00015,
-        "filterGain": 0.5
+        "filtered": 0.00015
       },
       {
         "freqHz": 605.0,
         "clean": 2e-05,
         "noisy": 0.00063,
-        "filtered": 0.0003,
-        "filterGain": 0.4834
+        "filtered": 0.0003
       },
       {
         "freqHz": 610.0,
         "clean": 2e-05,
         "noisy": 0.00066,
-        "filtered": 0.00031,
-        "filterGain": 0.467
+        "filtered": 0.00031
       },
       {
         "freqHz": 615.0,
         "clean": 2e-05,
         "noisy": 0.00084,
-        "filtered": 0.00038,
-        "filterGain": 0.4508
+        "filtered": 0.00038
       },
       {
         "freqHz": 620.0,
         "clean": 2e-05,
         "noisy": 0.0008,
-        "filtered": 0.00035,
-        "filterGain": 0.4348
+        "filtered": 0.00035
       },
       {
         "freqHz": 625.0,
         "clean": 2e-05,
         "noisy": 0.00086,
-        "filtered": 0.00036,
-        "filterGain": 0.4191
+        "filtered": 0.00036
       },
       {
         "freqHz": 630.0,
         "clean": 2e-05,
         "noisy": 0.00145,
-        "filtered": 0.00058,
-        "filterGain": 0.4036
+        "filtered": 0.00058
       },
       {
         "freqHz": 635.0,
         "clean": 2e-05,
         "noisy": 0.00076,
-        "filtered": 0.00029,
-        "filterGain": 0.3885
+        "filtered": 0.00029
       },
       {
         "freqHz": 640.0,
         "clean": 2e-05,
         "noisy": 0.00084,
-        "filtered": 0.00031,
-        "filterGain": 0.3737
+        "filtered": 0.00031
       },
       {
         "freqHz": 645.0,
         "clean": 2e-05,
         "noisy": 0.00026,
-        "filtered": 9e-05,
-        "filterGain": 0.3593
+        "filtered": 9e-05
       },
       {
         "freqHz": 650.0,
         "clean": 2e-05,
         "noisy": 0.00054,
-        "filtered": 0.00019,
-        "filterGain": 0.3452
+        "filtered": 0.00019
       },
       {
         "freqHz": 655.0,
         "clean": 2e-05,
         "noisy": 0.00027,
-        "filtered": 9e-05,
-        "filterGain": 0.3314
+        "filtered": 9e-05
       },
       {
         "freqHz": 660.0,
         "clean": 2e-05,
         "noisy": 0.00045,
-        "filtered": 0.00014,
-        "filterGain": 0.3181
+        "filtered": 0.00014
       },
       {
         "freqHz": 665.0,
         "clean": 2e-05,
         "noisy": 0.0006,
-        "filtered": 0.00018,
-        "filterGain": 0.3052
+        "filtered": 0.00018
       },
       {
         "freqHz": 670.0,
         "clean": 2e-05,
         "noisy": 0.00105,
-        "filtered": 0.00031,
-        "filterGain": 0.2926
+        "filtered": 0.00031
       },
       {
         "freqHz": 675.0,
         "clean": 2e-05,
         "noisy": 0.00068,
-        "filtered": 0.00019,
-        "filterGain": 0.2804
+        "filtered": 0.00019
       },
       {
         "freqHz": 680.0,
         "clean": 2e-05,
         "noisy": 0.00046,
-        "filtered": 0.00012,
-        "filterGain": 0.2687
+        "filtered": 0.00012
       },
       {
         "freqHz": 685.0,
         "clean": 2e-05,
         "noisy": 0.00064,
-        "filtered": 0.00016,
-        "filterGain": 0.2573
+        "filtered": 0.00016
       },
       {
         "freqHz": 690.0,
         "clean": 2e-05,
         "noisy": 0.00043,
-        "filtered": 0.00011,
-        "filterGain": 0.2464
+        "filtered": 0.00011
       },
       {
         "freqHz": 695.0,
         "clean": 2e-05,
         "noisy": 0.0009,
-        "filtered": 0.00021,
-        "filterGain": 0.2358
+        "filtered": 0.00021
       },
       {
         "freqHz": 700.0,
         "clean": 2e-05,
         "noisy": 0.00067,
-        "filtered": 0.00015,
-        "filterGain": 0.2256
+        "filtered": 0.00015
       },
       {
         "freqHz": 705.0,
         "clean": 2e-05,
         "noisy": 0.00042,
-        "filtered": 9e-05,
-        "filterGain": 0.2158
+        "filtered": 9e-05
       },
       {
         "freqHz": 710.0,
         "clean": 2e-05,
         "noisy": 0.00134,
-        "filtered": 0.00028,
-        "filterGain": 0.2064
+        "filtered": 0.00028
       },
       {
         "freqHz": 715.0,
         "clean": 2e-05,
         "noisy": 0.00114,
-        "filtered": 0.00022,
-        "filterGain": 0.1974
+        "filtered": 0.00022
       },
       {
         "freqHz": 720.0,
         "clean": 2e-05,
         "noisy": 0.00047,
-        "filtered": 9e-05,
-        "filterGain": 0.1887
+        "filtered": 9e-05
       },
       {
         "freqHz": 725.0,
         "clean": 1e-05,
         "noisy": 0.00042,
-        "filtered": 8e-05,
-        "filterGain": 0.1804
+        "filtered": 8e-05
       },
       {
         "freqHz": 730.0,
         "clean": 1e-05,
         "noisy": 0.00022,
-        "filtered": 4e-05,
-        "filterGain": 0.1724
+        "filtered": 4e-05
       },
       {
         "freqHz": 735.0,
         "clean": 1e-05,
         "noisy": 0.00071,
-        "filtered": 0.00012,
-        "filterGain": 0.1647
+        "filtered": 0.00012
       },
       {
         "freqHz": 740.0,
         "clean": 1e-05,
         "noisy": 0.00179,
-        "filtered": 0.00028,
-        "filterGain": 0.1574
+        "filtered": 0.00028
       },
       {
         "freqHz": 745.0,
         "clean": 1e-05,
         "noisy": 0.0005,
-        "filtered": 8e-05,
-        "filterGain": 0.1504
+        "filtered": 8e-05
       },
       {
         "freqHz": 750.0,
         "clean": 1e-05,
         "noisy": 0.00058,
-        "filtered": 8e-05,
-        "filterGain": 0.1437
+        "filtered": 8e-05
       },
       {
         "freqHz": 755.0,
         "clean": 1e-05,
         "noisy": 0.00068,
-        "filtered": 9e-05,
-        "filterGain": 0.1373
+        "filtered": 9e-05
       },
       {
         "freqHz": 760.0,
         "clean": 1e-05,
         "noisy": 0.00042,
-        "filtered": 5e-05,
-        "filterGain": 0.1311
+        "filtered": 5e-05
       },
       {
         "freqHz": 765.0,
         "clean": 1e-05,
         "noisy": 0.00112,
-        "filtered": 0.00014,
-        "filterGain": 0.1253
+        "filtered": 0.00014
       },
       {
         "freqHz": 770.0,
         "clean": 1e-05,
         "noisy": 0.00072,
-        "filtered": 9e-05,
-        "filterGain": 0.1197
+        "filtered": 9e-05
       },
       {
         "freqHz": 775.0,
         "clean": 1e-05,
         "noisy": 0.00211,
-        "filtered": 0.00024,
-        "filterGain": 0.1143
+        "filtered": 0.00024
       },
       {
         "freqHz": 780.0,
         "clean": 1e-05,
         "noisy": 0.00043,
-        "filtered": 5e-05,
-        "filterGain": 0.1092
+        "filtered": 5e-05
       },
       {
         "freqHz": 785.0,
         "clean": 1e-05,
         "noisy": 0.00113,
-        "filtered": 0.00012,
-        "filterGain": 0.1043
+        "filtered": 0.00012
       },
       {
         "freqHz": 790.0,
         "clean": 1e-05,
         "noisy": 0.00057,
-        "filtered": 6e-05,
-        "filterGain": 0.0997
+        "filtered": 6e-05
       },
       {
         "freqHz": 795.0,
         "clean": 1e-05,
         "noisy": 0.00049,
-        "filtered": 5e-05,
-        "filterGain": 0.0952
+        "filtered": 5e-05
       },
       {
         "freqHz": 800.0,
         "clean": 1e-05,
         "noisy": 0.00082,
-        "filtered": 7e-05,
-        "filterGain": 0.091
+        "filtered": 7e-05
       },
       {
         "freqHz": 805.0,
         "clean": 1e-05,
         "noisy": 0.0009,
-        "filtered": 8e-05,
-        "filterGain": 0.087
+        "filtered": 8e-05
       },
       {
         "freqHz": 810.0,
         "clean": 1e-05,
         "noisy": 0.00028,
-        "filtered": 2e-05,
-        "filterGain": 0.0831
+        "filtered": 2e-05
       },
       {
         "freqHz": 815.0,
         "clean": 1e-05,
         "noisy": 0.00039,
-        "filtered": 3e-05,
-        "filterGain": 0.0794
+        "filtered": 3e-05
       },
       {
         "freqHz": 820.0,
         "clean": 1e-05,
         "noisy": 0.0006,
-        "filtered": 5e-05,
-        "filterGain": 0.0759
+        "filtered": 5e-05
       },
       {
         "freqHz": 825.0,
         "clean": 1e-05,
         "noisy": 0.0003,
-        "filtered": 2e-05,
-        "filterGain": 0.0726
+        "filtered": 2e-05
       },
       {
         "freqHz": 830.0,
         "clean": 1e-05,
         "noisy": 0.00096,
-        "filtered": 7e-05,
-        "filterGain": 0.0694
+        "filtered": 7e-05
       },
       {
         "freqHz": 835.0,
         "clean": 1e-05,
         "noisy": 0.00057,
-        "filtered": 4e-05,
-        "filterGain": 0.0664
+        "filtered": 4e-05
       },
       {
         "freqHz": 840.0,
         "clean": 1e-05,
         "noisy": 0.00111,
-        "filtered": 7e-05,
-        "filterGain": 0.0635
+        "filtered": 7e-05
       },
       {
         "freqHz": 845.0,
         "clean": 1e-05,
         "noisy": 0.0007,
-        "filtered": 4e-05,
-        "filterGain": 0.0607
+        "filtered": 4e-05
       },
       {
         "freqHz": 850.0,
         "clean": 1e-05,
         "noisy": 0.00044,
-        "filtered": 3e-05,
-        "filterGain": 0.0581
+        "filtered": 3e-05
       },
       {
         "freqHz": 855.0,
         "clean": 1e-05,
         "noisy": 0.00027,
-        "filtered": 2e-05,
-        "filterGain": 0.0555
+        "filtered": 2e-05
       },
       {
         "freqHz": 860.0,
         "clean": 1e-05,
         "noisy": 0.00021,
-        "filtered": 1e-05,
-        "filterGain": 0.0532
+        "filtered": 1e-05
       },
       {
         "freqHz": 865.0,
         "clean": 1e-05,
         "noisy": 0.00099,
-        "filtered": 5e-05,
-        "filterGain": 0.0509
+        "filtered": 5e-05
       },
       {
         "freqHz": 870.0,
         "clean": 1e-05,
         "noisy": 0.00061,
-        "filtered": 3e-05,
-        "filterGain": 0.0487
+        "filtered": 3e-05
       },
       {
         "freqHz": 875.0,
         "clean": 1e-05,
         "noisy": 0.00081,
-        "filtered": 4e-05,
-        "filterGain": 0.0466
+        "filtered": 4e-05
       },
       {
         "freqHz": 880.0,
         "clean": 1e-05,
         "noisy": 0.00062,
-        "filtered": 3e-05,
-        "filterGain": 0.0446
+        "filtered": 3e-05
       },
       {
         "freqHz": 885.0,
         "clean": 1e-05,
         "noisy": 0.00061,
-        "filtered": 3e-05,
-        "filterGain": 0.0427
+        "filtered": 3e-05
       },
       {
         "freqHz": 890.0,
         "clean": 1e-05,
         "noisy": 0.00085,
-        "filtered": 3e-05,
-        "filterGain": 0.0409
+        "filtered": 3e-05
       },
       {
         "freqHz": 895.0,
         "clean": 1e-05,
         "noisy": 0.00016,
-        "filtered": 1e-05,
-        "filterGain": 0.0392
+        "filtered": 1e-05
       },
       {
         "freqHz": 900.0,
         "clean": 1e-05,
         "noisy": 0.00068,
-        "filtered": 3e-05,
-        "filterGain": 0.0376
+        "filtered": 3e-05
       },
       {
         "freqHz": 905.0,
         "clean": 1e-05,
         "noisy": 0.0008,
-        "filtered": 3e-05,
-        "filterGain": 0.036
+        "filtered": 3e-05
       },
       {
         "freqHz": 910.0,
         "clean": 1e-05,
         "noisy": 0.00134,
-        "filtered": 5e-05,
-        "filterGain": 0.0345
+        "filtered": 5e-05
       },
       {
         "freqHz": 915.0,
         "clean": 1e-05,
         "noisy": 0.0007,
-        "filtered": 2e-05,
-        "filterGain": 0.0331
+        "filtered": 2e-05
       },
       {
         "freqHz": 920.0,
         "clean": 1e-05,
         "noisy": 0.00098,
-        "filtered": 3e-05,
-        "filterGain": 0.0317
+        "filtered": 3e-05
       },
       {
         "freqHz": 925.0,
         "clean": 1e-05,
         "noisy": 0.00103,
-        "filtered": 3e-05,
-        "filterGain": 0.0304
+        "filtered": 3e-05
       },
       {
         "freqHz": 930.0,
         "clean": 1e-05,
         "noisy": 0.00149,
-        "filtered": 4e-05,
-        "filterGain": 0.0291
+        "filtered": 4e-05
       },
       {
         "freqHz": 935.0,
         "clean": 1e-05,
         "noisy": 0.00083,
-        "filtered": 2e-05,
-        "filterGain": 0.028
+        "filtered": 2e-05
       },
       {
         "freqHz": 940.0,
         "clean": 1e-05,
         "noisy": 0.00067,
-        "filtered": 2e-05,
-        "filterGain": 0.0268
+        "filtered": 2e-05
       },
       {
         "freqHz": 945.0,
         "clean": 1e-05,
         "noisy": 0.0008,
-        "filtered": 2e-05,
-        "filterGain": 0.0257
+        "filtered": 2e-05
       },
       {
         "freqHz": 950.0,
         "clean": 1e-05,
         "noisy": 0.00165,
-        "filtered": 4e-05,
-        "filterGain": 0.0247
+        "filtered": 4e-05
       },
       {
         "freqHz": 955.0,
         "clean": 1e-05,
         "noisy": 0.00092,
-        "filtered": 2e-05,
-        "filterGain": 0.0237
+        "filtered": 2e-05
       },
       {
         "freqHz": 960.0,
         "clean": 1e-05,
         "noisy": 0.00086,
-        "filtered": 2e-05,
-        "filterGain": 0.0228
+        "filtered": 2e-05
       },
       {
         "freqHz": 965.0,
         "clean": 1e-05,
         "noisy": 3e-05,
-        "filtered": 0.0,
-        "filterGain": 0.0218
+        "filtered": 0.0
       },
       {
         "freqHz": 970.0,
         "clean": 1e-05,
         "noisy": 0.00061,
-        "filtered": 1e-05,
-        "filterGain": 0.021
+        "filtered": 1e-05
       },
       {
         "freqHz": 975.0,
         "clean": 1e-05,
         "noisy": 0.00105,
-        "filtered": 2e-05,
-        "filterGain": 0.0202
+        "filtered": 2e-05
       },
       {
         "freqHz": 980.0,
         "clean": 1e-05,
         "noisy": 0.00077,
-        "filtered": 1e-05,
-        "filterGain": 0.0194
+        "filtered": 1e-05
       },
       {
         "freqHz": 985.0,
         "clean": 1e-05,
         "noisy": 0.00041,
-        "filtered": 1e-05,
-        "filterGain": 0.0186
+        "filtered": 1e-05
       },
       {
         "freqHz": 990.0,
         "clean": 1e-05,
         "noisy": 0.00152,
-        "filtered": 3e-05,
-        "filterGain": 0.0179
+        "filtered": 3e-05
       },
       {
         "freqHz": 995.0,
         "clean": 1e-05,
         "noisy": 0.00043,
-        "filtered": 1e-05,
-        "filterGain": 0.0172
+        "filtered": 1e-05
       },
       {
         "freqHz": 1000.0,
         "clean": 1e-05,
         "noisy": 0.00041,
-        "filtered": 1e-05,
-        "filterGain": 0.0165
+        "filtered": 1e-05
       },
       {
         "freqHz": 1005.0,
         "clean": 1e-05,
         "noisy": 0.00041,
-        "filtered": 1e-05,
-        "filterGain": 0.0159
+        "filtered": 1e-05
       },
       {
         "freqHz": 1010.0,
         "clean": 1e-05,
         "noisy": 0.0013,
-        "filtered": 2e-05,
-        "filterGain": 0.0153
+        "filtered": 2e-05
       },
       {
         "freqHz": 1015.0,
         "clean": 1e-05,
         "noisy": 0.00079,
-        "filtered": 1e-05,
-        "filterGain": 0.0147
+        "filtered": 1e-05
       },
       {
         "freqHz": 1020.0,
         "clean": 1e-05,
         "noisy": 0.00057,
-        "filtered": 1e-05,
-        "filterGain": 0.0141
+        "filtered": 1e-05
       },
       {
         "freqHz": 1025.0,
         "clean": 1e-05,
         "noisy": 0.00073,
-        "filtered": 1e-05,
-        "filterGain": 0.0136
+        "filtered": 1e-05
       },
       {
         "freqHz": 1030.0,
         "clean": 1e-05,
         "noisy": 0.0002,
-        "filtered": 0.0,
-        "filterGain": 0.0131
+        "filtered": 0.0
       },
       {
         "freqHz": 1035.0,
         "clean": 1e-05,
         "noisy": 0.00064,
-        "filtered": 1e-05,
-        "filterGain": 0.0126
+        "filtered": 1e-05
       },
       {
         "freqHz": 1040.0,
         "clean": 1e-05,
         "noisy": 0.0003,
-        "filtered": 0.0,
-        "filterGain": 0.0121
+        "filtered": 0.0
       },
       {
         "freqHz": 1045.0,
         "clean": 1e-05,
         "noisy": 0.00013,
-        "filtered": 0.0,
-        "filterGain": 0.0117
+        "filtered": 0.0
       },
       {
         "freqHz": 1050.0,
         "clean": 1e-05,
         "noisy": 0.00108,
-        "filtered": 1e-05,
-        "filterGain": 0.0112
+        "filtered": 1e-05
       },
       {
         "freqHz": 1055.0,
         "clean": 1e-05,
         "noisy": 0.00029,
-        "filtered": 0.0,
-        "filterGain": 0.0108
+        "filtered": 0.0
       },
       {
         "freqHz": 1060.0,
         "clean": 1e-05,
         "noisy": 0.00081,
-        "filtered": 1e-05,
-        "filterGain": 0.0104
+        "filtered": 1e-05
       },
       {
         "freqHz": 1065.0,
         "clean": 1e-05,
         "noisy": 0.00023,
-        "filtered": 0.0,
-        "filterGain": 0.01
+        "filtered": 0.0
       },
       {
         "freqHz": 1070.0,
         "clean": 1e-05,
         "noisy": 0.00094,
-        "filtered": 1e-05,
-        "filterGain": 0.0097
+        "filtered": 1e-05
       },
       {
         "freqHz": 1075.0,
         "clean": 1e-05,
         "noisy": 0.001,
-        "filtered": 1e-05,
-        "filterGain": 0.0093
+        "filtered": 1e-05
       },
       {
         "freqHz": 1080.0,
         "clean": 1e-05,
         "noisy": 0.00011,
-        "filtered": 0.0,
-        "filterGain": 0.009
+        "filtered": 0.0
       },
       {
         "freqHz": 1085.0,
         "clean": 1e-05,
         "noisy": 0.00039,
-        "filtered": 0.0,
-        "filterGain": 0.0087
+        "filtered": 0.0
       },
       {
         "freqHz": 1090.0,
         "clean": 1e-05,
         "noisy": 0.00077,
-        "filtered": 1e-05,
-        "filterGain": 0.0084
+        "filtered": 1e-05
       },
       {
         "freqHz": 1095.0,
         "clean": 1e-05,
         "noisy": 0.00227,
-        "filtered": 2e-05,
-        "filterGain": 0.0081
+        "filtered": 2e-05
       },
       {
         "freqHz": 1100.0,
         "clean": 1e-05,
         "noisy": 0.00055,
-        "filtered": 0.0,
-        "filterGain": 0.0078
+        "filtered": 0.0
       },
       {
         "freqHz": 1105.0,
         "clean": 1e-05,
         "noisy": 0.00089,
-        "filtered": 1e-05,
-        "filterGain": 0.0075
+        "filtered": 1e-05
       },
       {
         "freqHz": 1110.0,
         "clean": 1e-05,
         "noisy": 0.0008,
-        "filtered": 1e-05,
-        "filterGain": 0.0072
+        "filtered": 1e-05
       },
       {
         "freqHz": 1115.0,
         "clean": 1e-05,
         "noisy": 0.00106,
-        "filtered": 1e-05,
-        "filterGain": 0.007
+        "filtered": 1e-05
       },
       {
         "freqHz": 1120.0,
         "clean": 1e-05,
         "noisy": 0.00031,
-        "filtered": 0.0,
-        "filterGain": 0.0067
+        "filtered": 0.0
       },
       {
         "freqHz": 1125.0,
         "clean": 1e-05,
         "noisy": 0.00078,
-        "filtered": 1e-05,
-        "filterGain": 0.0065
+        "filtered": 1e-05
       },
       {
         "freqHz": 1130.0,
         "clean": 1e-05,
         "noisy": 0.00049,
-        "filtered": 0.0,
-        "filterGain": 0.0063
+        "filtered": 0.0
       },
       {
         "freqHz": 1135.0,
         "clean": 1e-05,
         "noisy": 0.001,
-        "filtered": 1e-05,
-        "filterGain": 0.0061
+        "filtered": 1e-05
       },
       {
         "freqHz": 1140.0,
         "clean": 1e-05,
         "noisy": 0.00036,
-        "filtered": 0.0,
-        "filterGain": 0.0059
+        "filtered": 0.0
       },
       {
         "freqHz": 1145.0,
         "clean": 1e-05,
         "noisy": 0.00069,
-        "filtered": 0.0,
-        "filterGain": 0.0057
+        "filtered": 0.0
       },
       {
         "freqHz": 1150.0,
         "clean": 1e-05,
         "noisy": 0.00081,
-        "filtered": 0.0,
-        "filterGain": 0.0055
+        "filtered": 0.0
       },
       {
         "freqHz": 1155.0,
         "clean": 1e-05,
         "noisy": 0.00083,
-        "filtered": 0.0,
-        "filterGain": 0.0053
+        "filtered": 0.0
       },
       {
         "freqHz": 1160.0,
         "clean": 1e-05,
         "noisy": 0.00097,
-        "filtered": 0.0,
-        "filterGain": 0.0051
+        "filtered": 0.0
       },
       {
         "freqHz": 1165.0,
         "clean": 1e-05,
         "noisy": 0.00062,
-        "filtered": 0.0,
-        "filterGain": 0.0049
+        "filtered": 0.0
       },
       {
         "freqHz": 1170.0,
         "clean": 1e-05,
         "noisy": 7e-05,
-        "filtered": 0.0,
-        "filterGain": 0.0048
+        "filtered": 0.0
       },
       {
         "freqHz": 1175.0,
         "clean": 0.0,
         "noisy": 0.00159,
-        "filtered": 1e-05,
-        "filterGain": 0.0046
+        "filtered": 1e-05
       },
       {
         "freqHz": 1180.0,
         "clean": 0.0,
         "noisy": 0.00017,
-        "filtered": 0.0,
-        "filterGain": 0.0044
+        "filtered": 0.0
       },
       {
         "freqHz": 1185.0,
         "clean": 0.0,
         "noisy": 0.00044,
-        "filtered": 0.0,
-        "filterGain": 0.0043
+        "filtered": 0.0
       },
       {
         "freqHz": 1190.0,
         "clean": 0.0,
         "noisy": 0.00116,
-        "filtered": 0.0,
-        "filterGain": 0.0042
+        "filtered": 0.0
       },
       {
         "freqHz": 1195.0,
         "clean": 0.0,
         "noisy": 0.00071,
-        "filtered": 0.0,
-        "filterGain": 0.004
+        "filtered": 0.0
       },
       {
         "freqHz": 1200.0,
         "clean": 0.0,
         "noisy": 0.00208,
-        "filtered": 1e-05,
-        "filterGain": 0.0039
+        "filtered": 1e-05
       },
       {
         "freqHz": 1205.0,
         "clean": 0.0,
         "noisy": 0.00044,
-        "filtered": 0.0,
-        "filterGain": 0.0038
+        "filtered": 0.0
       },
       {
         "freqHz": 1210.0,
         "clean": 0.0,
         "noisy": 0.00037,
-        "filtered": 0.0,
-        "filterGain": 0.0036
+        "filtered": 0.0
       },
       {
         "freqHz": 1215.0,
         "clean": 0.0,
         "noisy": 0.00051,
-        "filtered": 0.0,
-        "filterGain": 0.0035
+        "filtered": 0.0
       },
       {
         "freqHz": 1220.0,
         "clean": 0.0,
         "noisy": 0.0006,
-        "filtered": 0.0,
-        "filterGain": 0.0034
+        "filtered": 0.0
       },
       {
         "freqHz": 1225.0,
         "clean": 0.0,
         "noisy": 0.00061,
-        "filtered": 0.0,
-        "filterGain": 0.0033
+        "filtered": 0.0
       },
       {
         "freqHz": 1230.0,
         "clean": 0.0,
         "noisy": 0.00054,
-        "filtered": 0.0,
-        "filterGain": 0.0032
+        "filtered": 0.0
       },
       {
         "freqHz": 1235.0,
         "clean": 0.0,
         "noisy": 0.0013,
-        "filtered": 0.0,
-        "filterGain": 0.0031
+        "filtered": 0.0
       },
       {
         "freqHz": 1240.0,
         "clean": 0.0,
         "noisy": 0.00067,
-        "filtered": 0.0,
-        "filterGain": 0.003
+        "filtered": 0.0
       },
       {
         "freqHz": 1245.0,
         "clean": 0.0,
         "noisy": 0.00111,
-        "filtered": 0.0,
-        "filterGain": 0.0029
+        "filtered": 0.0
       },
       {
         "freqHz": 1250.0,
         "clean": 0.0,
         "noisy": 0.00095,
-        "filtered": 0.0,
-        "filterGain": 0.0028
+        "filtered": 0.0
       },
       {
         "freqHz": 1255.0,
         "clean": 0.0,
         "noisy": 0.00071,
-        "filtered": 0.0,
-        "filterGain": 0.0027
+        "filtered": 0.0
       },
       {
         "freqHz": 1260.0,
         "clean": 0.0,
         "noisy": 0.00078,
-        "filtered": 0.0,
-        "filterGain": 0.0026
+        "filtered": 0.0
       },
       {
         "freqHz": 1265.0,
         "clean": 0.0,
         "noisy": 0.00154,
-        "filtered": 0.0,
-        "filterGain": 0.0026
+        "filtered": 0.0
       },
       {
         "freqHz": 1270.0,
         "clean": 0.0,
         "noisy": 0.00125,
-        "filtered": 0.0,
-        "filterGain": 0.0025
+        "filtered": 0.0
       },
       {
         "freqHz": 1275.0,
         "clean": 0.0,
         "noisy": 0.00042,
-        "filtered": 0.0,
-        "filterGain": 0.0024
+        "filtered": 0.0
       },
       {
         "freqHz": 1280.0,
         "clean": 0.0,
         "noisy": 0.00052,
-        "filtered": 0.0,
-        "filterGain": 0.0023
+        "filtered": 0.0
       },
       {
         "freqHz": 1285.0,
         "clean": 0.0,
         "noisy": 0.00051,
-        "filtered": 0.0,
-        "filterGain": 0.0023
+        "filtered": 0.0
       },
       {
         "freqHz": 1290.0,
         "clean": 0.0,
         "noisy": 0.00062,
-        "filtered": 0.0,
-        "filterGain": 0.0022
+        "filtered": 0.0
       },
       {
         "freqHz": 1295.0,
         "clean": 0.0,
         "noisy": 0.00092,
-        "filtered": 0.0,
-        "filterGain": 0.0021
+        "filtered": 0.0
       },
       {
         "freqHz": 1300.0,
         "clean": 0.0,
         "noisy": 0.00065,
-        "filtered": 0.0,
-        "filterGain": 0.0021
+        "filtered": 0.0
       },
       {
         "freqHz": 1305.0,
         "clean": 0.0,
         "noisy": 0.00061,
-        "filtered": 0.0,
-        "filterGain": 0.002
+        "filtered": 0.0
       },
       {
         "freqHz": 1310.0,
         "clean": 0.0,
         "noisy": 0.00019,
-        "filtered": 0.0,
-        "filterGain": 0.0019
+        "filtered": 0.0
       },
       {
         "freqHz": 1315.0,
         "clean": 0.0,
         "noisy": 0.00077,
-        "filtered": 0.0,
-        "filterGain": 0.0019
+        "filtered": 0.0
       },
       {
         "freqHz": 1320.0,
         "clean": 0.0,
         "noisy": 0.00076,
-        "filtered": 0.0,
-        "filterGain": 0.0018
+        "filtered": 0.0
       },
       {
         "freqHz": 1325.0,
         "clean": 0.0,
         "noisy": 0.00092,
-        "filtered": 0.0,
-        "filterGain": 0.0018
+        "filtered": 0.0
       },
       {
         "freqHz": 1330.0,
         "clean": 0.0,
         "noisy": 0.00059,
-        "filtered": 0.0,
-        "filterGain": 0.0017
+        "filtered": 0.0
       },
       {
         "freqHz": 1335.0,
         "clean": 0.0,
         "noisy": 0.00029,
-        "filtered": 0.0,
-        "filterGain": 0.0017
+        "filtered": 0.0
       },
       {
         "freqHz": 1340.0,
         "clean": 0.0,
         "noisy": 0.00016,
-        "filtered": 0.0,
-        "filterGain": 0.0016
+        "filtered": 0.0
       },
       {
         "freqHz": 1345.0,
         "clean": 0.0,
         "noisy": 0.00084,
-        "filtered": 0.0,
-        "filterGain": 0.0016
+        "filtered": 0.0
       },
       {
         "freqHz": 1350.0,
         "clean": 0.0,
         "noisy": 0.00077,
-        "filtered": 0.0,
-        "filterGain": 0.0015
+        "filtered": 0.0
       },
       {
         "freqHz": 1355.0,
         "clean": 0.0,
         "noisy": 0.00084,
-        "filtered": 0.0,
-        "filterGain": 0.0015
+        "filtered": 0.0
       },
       {
         "freqHz": 1360.0,
         "clean": 0.0,
         "noisy": 0.00083,
-        "filtered": 0.0,
-        "filterGain": 0.0014
+        "filtered": 0.0
       },
       {
         "freqHz": 1365.0,
         "clean": 0.0,
         "noisy": 0.00038,
-        "filtered": 0.0,
-        "filterGain": 0.0014
+        "filtered": 0.0
       },
       {
         "freqHz": 1370.0,
         "clean": 0.0,
         "noisy": 0.00078,
-        "filtered": 0.0,
-        "filterGain": 0.0014
+        "filtered": 0.0
       },
       {
         "freqHz": 1375.0,
         "clean": 0.0,
         "noisy": 0.00113,
-        "filtered": 0.0,
-        "filterGain": 0.0013
+        "filtered": 0.0
       },
       {
         "freqHz": 1380.0,
         "clean": 0.0,
         "noisy": 0.00055,
-        "filtered": 0.0,
-        "filterGain": 0.0013
+        "filtered": 0.0
       },
       {
         "freqHz": 1385.0,
         "clean": 0.0,
         "noisy": 0.0011,
-        "filtered": 0.0,
-        "filterGain": 0.0012
+        "filtered": 0.0
       },
       {
         "freqHz": 1390.0,
         "clean": 0.0,
         "noisy": 0.00131,
-        "filtered": 0.0,
-        "filterGain": 0.0012
+        "filtered": 0.0
       },
       {
         "freqHz": 1395.0,
         "clean": 0.0,
         "noisy": 0.0007,
-        "filtered": 0.0,
-        "filterGain": 0.0012
+        "filtered": 0.0
       },
       {
         "freqHz": 1400.0,
         "clean": 0.0,
         "noisy": 4e-05,
-        "filtered": 0.0,
-        "filterGain": 0.0011
+        "filtered": 0.0
       },
       {
         "freqHz": 1405.0,
         "clean": 0.0,
         "noisy": 0.00121,
-        "filtered": 0.0,
-        "filterGain": 0.0011
+        "filtered": 0.0
       },
       {
         "freqHz": 1410.0,
         "clean": 0.0,
         "noisy": 0.0011,
-        "filtered": 0.0,
-        "filterGain": 0.0011
+        "filtered": 0.0
       },
       {
         "freqHz": 1415.0,
         "clean": 0.0,
         "noisy": 0.00049,
-        "filtered": 0.0,
-        "filterGain": 0.001
+        "filtered": 0.0
       },
       {
         "freqHz": 1420.0,
         "clean": 0.0,
         "noisy": 0.00073,
-        "filtered": 0.0,
-        "filterGain": 0.001
+        "filtered": 0.0
       },
       {
         "freqHz": 1425.0,
         "clean": 0.0,
         "noisy": 0.00076,
-        "filtered": 0.0,
-        "filterGain": 0.001
+        "filtered": 0.0
       },
       {
         "freqHz": 1430.0,
         "clean": 0.0,
         "noisy": 0.00109,
-        "filtered": 0.0,
-        "filterGain": 0.001
+        "filtered": 0.0
       },
       {
         "freqHz": 1435.0,
         "clean": 0.0,
         "noisy": 0.00107,
-        "filtered": 0.0,
-        "filterGain": 0.0009
+        "filtered": 0.0
       },
       {
         "freqHz": 1440.0,
         "clean": 0.0,
         "noisy": 0.00044,
-        "filtered": 0.0,
-        "filterGain": 0.0009
+        "filtered": 0.0
       },
       {
         "freqHz": 1445.0,
         "clean": 0.0,
         "noisy": 0.00082,
-        "filtered": 0.0,
-        "filterGain": 0.0009
+        "filtered": 0.0
       },
       {
         "freqHz": 1450.0,
         "clean": 0.0,
         "noisy": 0.00119,
-        "filtered": 0.0,
-        "filterGain": 0.0009
+        "filtered": 0.0
       },
       {
         "freqHz": 1455.0,
         "clean": 0.0,
         "noisy": 0.0009,
-        "filtered": 0.0,
-        "filterGain": 0.0008
+        "filtered": 0.0
       },
       {
         "freqHz": 1460.0,
         "clean": 0.0,
         "noisy": 0.00023,
-        "filtered": 0.0,
-        "filterGain": 0.0008
+        "filtered": 0.0
       },
       {
         "freqHz": 1465.0,
         "clean": 0.0,
         "noisy": 0.00014,
-        "filtered": 0.0,
-        "filterGain": 0.0008
+        "filtered": 0.0
       },
       {
         "freqHz": 1470.0,
         "clean": 0.0,
         "noisy": 0.00086,
-        "filtered": 0.0,
-        "filterGain": 0.0008
+        "filtered": 0.0
       },
       {
         "freqHz": 1475.0,
         "clean": 0.0,
         "noisy": 0.00056,
-        "filtered": 0.0,
-        "filterGain": 0.0007
+        "filtered": 0.0
       },
       {
         "freqHz": 1480.0,
         "clean": 0.0,
         "noisy": 0.00044,
-        "filtered": 0.0,
-        "filterGain": 0.0007
+        "filtered": 0.0
       },
       {
         "freqHz": 1485.0,
         "clean": 0.0,
         "noisy": 0.00093,
-        "filtered": 0.0,
-        "filterGain": 0.0007
+        "filtered": 0.0
       },
       {
         "freqHz": 1490.0,
         "clean": 0.0,
         "noisy": 0.00184,
-        "filtered": 0.0,
-        "filterGain": 0.0007
+        "filtered": 0.0
       },
       {
         "freqHz": 1495.0,
         "clean": 0.0,
         "noisy": 0.00069,
-        "filtered": 0.0,
-        "filterGain": 0.0007
+        "filtered": 0.0
       },
       {
         "freqHz": 1500.0,
         "clean": 0.0,
         "noisy": 0.00023,
-        "filtered": 0.0,
-        "filterGain": 0.0007
+        "filtered": 0.0
       },
       {
         "freqHz": 1505.0,
         "clean": 0.0,
         "noisy": 0.00088,
-        "filtered": 0.0,
-        "filterGain": 0.0006
+        "filtered": 0.0
       },
       {
         "freqHz": 1510.0,
         "clean": 0.0,
         "noisy": 0.00048,
-        "filtered": 0.0,
-        "filterGain": 0.0006
+        "filtered": 0.0
       },
       {
         "freqHz": 1515.0,
         "clean": 0.0,
         "noisy": 0.00026,
-        "filtered": 0.0,
-        "filterGain": 0.0006
+        "filtered": 0.0
       },
       {
         "freqHz": 1520.0,
         "clean": 0.0,
         "noisy": 0.00053,
-        "filtered": 0.0,
-        "filterGain": 0.0006
+        "filtered": 0.0
       },
       {
         "freqHz": 1525.0,
         "clean": 0.0,
         "noisy": 0.00091,
-        "filtered": 0.0,
-        "filterGain": 0.0006
+        "filtered": 0.0
       },
       {
         "freqHz": 1530.0,
         "clean": 0.0,
         "noisy": 0.00106,
-        "filtered": 0.0,
-        "filterGain": 0.0006
+        "filtered": 0.0
       },
       {
         "freqHz": 1535.0,
         "clean": 0.0,
         "noisy": 0.00057,
-        "filtered": 0.0,
-        "filterGain": 0.0005
+        "filtered": 0.0
       },
       {
         "freqHz": 1540.0,
         "clean": 0.0,
         "noisy": 0.00142,
-        "filtered": 0.0,
-        "filterGain": 0.0005
+        "filtered": 0.0
       },
       {
         "freqHz": 1545.0,
         "clean": 0.0,
         "noisy": 0.00067,
-        "filtered": 0.0,
-        "filterGain": 0.0005
+        "filtered": 0.0
       },
       {
         "freqHz": 1550.0,
         "clean": 0.0,
         "noisy": 0.00055,
-        "filtered": 0.0,
-        "filterGain": 0.0005
+        "filtered": 0.0
       },
       {
         "freqHz": 1555.0,
         "clean": 0.0,
         "noisy": 0.0007,
-        "filtered": 0.0,
-        "filterGain": 0.0005
+        "filtered": 0.0
       },
       {
         "freqHz": 1560.0,
         "clean": 0.0,
         "noisy": 0.00154,
-        "filtered": 0.0,
-        "filterGain": 0.0005
+        "filtered": 0.0
       },
       {
         "freqHz": 1565.0,
         "clean": 0.0,
         "noisy": 0.00047,
-        "filtered": 0.0,
-        "filterGain": 0.0005
+        "filtered": 0.0
       },
       {
         "freqHz": 1570.0,
         "clean": 0.0,
         "noisy": 0.00074,
-        "filtered": 0.0,
-        "filterGain": 0.0005
+        "filtered": 0.0
       },
       {
         "freqHz": 1575.0,
         "clean": 0.0,
         "noisy": 0.00139,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1580.0,
         "clean": 0.0,
         "noisy": 0.0013,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1585.0,
         "clean": 0.0,
         "noisy": 0.00121,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1590.0,
         "clean": 0.0,
         "noisy": 0.00054,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1595.0,
         "clean": 0.0,
         "noisy": 0.00032,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1600.0,
         "clean": 0.0,
         "noisy": 0.0008,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1605.0,
         "clean": 0.0,
         "noisy": 0.00023,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1610.0,
         "clean": 0.0,
         "noisy": 0.00073,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1615.0,
         "clean": 0.0,
         "noisy": 0.00169,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1620.0,
         "clean": 0.0,
         "noisy": 0.00103,
-        "filtered": 0.0,
-        "filterGain": 0.0004
+        "filtered": 0.0
       },
       {
         "freqHz": 1625.0,
         "clean": 0.0,
         "noisy": 0.00046,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1630.0,
         "clean": 0.0,
         "noisy": 0.00026,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1635.0,
         "clean": 0.0,
         "noisy": 0.00118,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1640.0,
         "clean": 0.0,
         "noisy": 0.00062,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1645.0,
         "clean": 0.0,
         "noisy": 0.00043,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1650.0,
         "clean": 0.0,
         "noisy": 0.00034,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1655.0,
         "clean": 0.0,
         "noisy": 0.00063,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1660.0,
         "clean": 0.0,
         "noisy": 0.00073,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1665.0,
         "clean": 0.0,
         "noisy": 0.00095,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1670.0,
         "clean": 0.0,
         "noisy": 0.00157,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1675.0,
         "clean": 0.0,
         "noisy": 0.0006,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1680.0,
         "clean": 0.0,
         "noisy": 0.00043,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1685.0,
         "clean": 0.0,
         "noisy": 0.00051,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1690.0,
         "clean": 0.0,
         "noisy": 0.00128,
-        "filtered": 0.0,
-        "filterGain": 0.0003
+        "filtered": 0.0
       },
       {
         "freqHz": 1695.0,
         "clean": 0.0,
         "noisy": 0.00076,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1700.0,
         "clean": 0.0,
         "noisy": 0.00018,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1705.0,
         "clean": 0.0,
         "noisy": 0.00095,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1710.0,
         "clean": 0.0,
         "noisy": 0.00098,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1715.0,
         "clean": 0.0,
         "noisy": 0.00059,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1720.0,
         "clean": 0.0,
         "noisy": 0.00125,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1725.0,
         "clean": 0.0,
         "noisy": 0.00133,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1730.0,
         "clean": 0.0,
         "noisy": 0.00039,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1735.0,
         "clean": 0.0,
         "noisy": 0.00165,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1740.0,
         "clean": 0.0,
         "noisy": 0.00102,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1745.0,
         "clean": 0.0,
         "noisy": 0.00085,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1750.0,
         "clean": 0.0,
         "noisy": 0.00023,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1755.0,
         "clean": 0.0,
         "noisy": 0.00028,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1760.0,
         "clean": 0.0,
         "noisy": 0.0006,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1765.0,
         "clean": 0.0,
         "noisy": 0.0001,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1770.0,
         "clean": 0.0,
         "noisy": 0.00083,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1775.0,
         "clean": 0.0,
         "noisy": 0.00108,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1780.0,
         "clean": 0.0,
         "noisy": 8e-05,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1785.0,
         "clean": 0.0,
         "noisy": 0.00102,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1790.0,
         "clean": 0.0,
         "noisy": 0.00062,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1795.0,
         "clean": 0.0,
         "noisy": 0.00028,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1800.0,
         "clean": 0.0,
         "noisy": 0.00148,
-        "filtered": 0.0,
-        "filterGain": 0.0002
+        "filtered": 0.0
       },
       {
         "freqHz": 1805.0,
         "clean": 0.0,
         "noisy": 0.00043,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1810.0,
         "clean": 0.0,
         "noisy": 0.001,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1815.0,
         "clean": 0.0,
         "noisy": 0.00099,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1820.0,
         "clean": 0.0,
         "noisy": 0.00086,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1825.0,
         "clean": 0.0,
         "noisy": 0.00115,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1830.0,
         "clean": 0.0,
         "noisy": 0.00042,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1835.0,
         "clean": 0.0,
         "noisy": 0.00088,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1840.0,
         "clean": 0.0,
         "noisy": 0.0012,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1845.0,
         "clean": 0.0,
         "noisy": 0.00144,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1850.0,
         "clean": 0.0,
         "noisy": 0.00013,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1855.0,
         "clean": 0.0,
         "noisy": 0.00098,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1860.0,
         "clean": 0.0,
         "noisy": 7e-05,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1865.0,
         "clean": 0.0,
         "noisy": 0.00123,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1870.0,
         "clean": 0.0,
         "noisy": 0.00125,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1875.0,
         "clean": 0.0,
         "noisy": 0.0005,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1880.0,
         "clean": 0.0,
         "noisy": 0.00143,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1885.0,
         "clean": 0.0,
         "noisy": 0.0007,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1890.0,
         "clean": 0.0,
         "noisy": 0.00118,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1895.0,
         "clean": 0.0,
         "noisy": 0.00102,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1900.0,
         "clean": 0.0,
         "noisy": 0.00048,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1905.0,
         "clean": 0.0,
         "noisy": 0.00063,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1910.0,
         "clean": 0.0,
         "noisy": 0.00052,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1915.0,
         "clean": 0.0,
         "noisy": 0.00112,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1920.0,
         "clean": 0.0,
         "noisy": 0.00119,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1925.0,
         "clean": 0.0,
         "noisy": 0.00046,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1930.0,
         "clean": 0.0,
         "noisy": 0.00136,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1935.0,
         "clean": 0.0,
         "noisy": 0.00104,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1940.0,
         "clean": 0.0,
         "noisy": 0.00129,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1945.0,
         "clean": 0.0,
         "noisy": 0.00075,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1950.0,
         "clean": 0.0,
         "noisy": 0.00085,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1955.0,
         "clean": 0.0,
         "noisy": 0.00075,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1960.0,
         "clean": 0.0,
         "noisy": 0.00087,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1965.0,
         "clean": 0.0,
         "noisy": 0.00202,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1970.0,
         "clean": 0.0,
         "noisy": 0.00114,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1975.0,
         "clean": 0.0,
         "noisy": 0.00045,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1980.0,
         "clean": 0.0,
         "noisy": 0.00075,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1985.0,
         "clean": 0.0,
         "noisy": 0.00072,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1990.0,
         "clean": 0.0,
         "noisy": 0.00031,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 1995.0,
         "clean": 0.0,
         "noisy": 0.00065,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       },
       {
         "freqHz": 2000.0,
         "clean": 0.0,
         "noisy": 0.00044,
-        "filtered": 0.0,
-        "filterGain": 0.0001
+        "filtered": 0.0
       }
     ]
   },
+  "speech": {
+    "source": "NASA Apollo 11 ('One small step for man') via Wikimedia Commons",
+    "license": "Public Domain (PD-USGov-NASA)",
+    "samplingFrequencyHz": 44100,
+    "durationSec": 4.5,
+    "noiseSigma": 0.08,
+    "cutoffFreqHz": 3400.0,
+    "snrNoisyDb": 8.65,
+    "snrFilteredDb": 16.87,
+    "snrImprovementDb": 8.23
+  },
   "compression": {
-    "convention": "K counts unique conjugate-symmetric frequency components in the one-sided FFT; both positive and negative conjugate bins are retained to guarantee real-valued reconstruction.",
+    "convention": "K counts unique conjugate-symmetric frequency components in the one-sided FFT; both positive and negative conjugate bins are retained.",
     "acceptableThresholdPct": 5.0,
     "selectedK": 50,
     "selectedRelErrorPct": 3.56,
