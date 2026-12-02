@@ -1,0 +1,30 @@
+# MATLAB temporary & autosave files
+*.asv
+*.m~
+*.mat~
+
+# Python / verification caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Web build artifacts
+web/node_modules/
+web/dist/
+web/.vite/
+
+# Vercel local state
+.vercel/
+web/.vercel/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
